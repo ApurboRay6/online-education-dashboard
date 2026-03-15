@@ -1,0 +1,47 @@
+@font-face {
+    font-family: 'Inter Display';
+    src: url('../fonts/InterDisplay/InterDisplay-Light.eot');
+    src: url('../fonts/InterDisplay/InterDisplay-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/InterDisplay/InterDisplay-Light.woff2') format('woff2'),
+        url('../fonts/InterDisplay/InterDisplay-Light.woff') format('woff'),
+        url('../fonts/InterDisplay/InterDisplay-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter Display';
+    src: url('../fonts/InterDisplay/InterDisplay-Bold.eot');
+    src: url('../fonts/InterDisplay/InterDisplay-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/InterDisplay/InterDisplay-Bold.woff2') format('woff2'),
+        url('../fonts/InterDisplay/InterDisplay-Bold.woff') format('woff'),
+        url('../fonts/InterDisplay/InterDisplay-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter Display';
+    src: url('../fonts/InterDisplay/InterDisplay-Medium.eot');
+    src: url('../fonts/InterDisplay/InterDisplay-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/InterDisplay/InterDisplay-Medium.woff2') format('woff2'),
+        url('../fonts/InterDisplay/InterDisplay-Medium.woff') format('woff'),
+        url('../fonts/InterDisplay/InterDisplay-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter Display';
+    src: url('../fonts/InterDisplay/InterDisplay-Regular.eot');
+    src: url('../fonts/InterDisplay/InterDisplay-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/InterDisplay/InterDisplay-Regular.woff2') format('woff2'),
+        url('../fonts/InterDisplay/InterDisplay-Regular.woff') format('woff'),
+        url('../fonts/InterDisplay/InterDisplay-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
